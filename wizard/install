@@ -1,0 +1,11 @@
+[
+    {
+        "stepTitle": "安装说明",
+        "items": [
+            {
+                "type": "tips",
+                "helpText": "<p><b>NAS控制面板（v1.1.5）</b></p><p>安装后在飞牛桌面生成图标，点击即可打开面板（经飞牛统一网关，需先登录飞牛账号）。</p><p><b>主要功能</b></p><ul><li><b>硬件配置检测</b>：单页仪表盘（CPU / 显卡 / 主板 / 内存条品牌 / 网络 / 阵列卡与磁盘概览）</li><li><b>阵列卡</b>：自动识别 MegaRAID / HBA 直通 / 纯 SATA，显示型号、温度与物理盘</li><li><b>硬盘 SMART</b>：每块盘健康、温度、转速、品牌、容量</li><li><b>系统资源</b>：负载、内存、温度、风扇转速、电压、磁盘 I/O</li><li><b>风扇控制</b>：预设档调速 + 自定义「温度→PWM」曲线（静音 / 均衡 / 性能预设）</li><li><b>存储卷 / Docker</b>：RAID 状态、挂载点、容器资源与端口</li><li><b>启动设置</b>：GRUB 启动项参数编辑 + update-grub / grub-mkconfig 生效</li><li><b>电源设置</b>：电源键 / 重启键 / 休眠键 / 合盖动作（systemd-logind）</li><li><b>CPU 设置</b>：调频策略（governor）、频率上下限、能效偏好，保存后开机自启生效</li><li><b>SSH 设置</b>：root 登录 / 密码登录 / 密钥登录 / 端口转发等 sshd 策略，可改 root 密码并重启服务</li><li><b>设备信息</b>：PCI 设备（插槽 / 类型 / 设备 ID / 驱动）与 USB 设备列表</li></ul><p><b>依赖说明</b></p><p>安装时自动安装：smartmontools、lm-sensors、mdadm、Flask、dmidecode、i2c-tools、ethtool，以及设备信息页所需的 pciutils（lspci）与 usbutils（lsusb）。<br><b>storcli 已随包内置</b>：MegaRAID / HBA 卡用户无需手动下载，安装即落地到 /opt/MegaRAID/storcli。</p><p><b>访问提示</b></p><p>面板经飞牛统一网关打开（网关在本机转发到应用本地 socket），需先登录飞牛账号；若从外部网络访问，请通过飞牛的远程访问 / 反向代理，<b>不要直接暴露本地服务端口</b>。</p>"
+            }
+        ]
+    }
+]

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>电源设置 · NAS控制面板</title>
+<link rel="stylesheet" href="static/settings.css">
+<style>
+  .phead h1 svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;color:var(--c-primary)}
+</style>
+</head>
+<body data-panel="power">
+
+<div class="phead">
+  <div class="pt">
+    <h1>
+      <svg viewBox="0 0 24 24"><path d="M12 2v10"/><path d="M18.4 6.6a9 9 0 1 1-12.77.04"/></svg>
+      电源设置
+    </h1>
+    <div class="psub" id="pSub">正在读取电源键与机盖动作设置…</div>
+  </div>
+  <div class="pacts" id="pActs"></div>
+</div>
+
+<div id="pBody"><div class="empty">正在加载…</div></div>
+<div class="toast" id="toast"></div>
+
+<script src="static/settings.js"></script>
+</body>
+</html>

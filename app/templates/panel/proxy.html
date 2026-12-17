@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>代理设置 · NAS控制面板</title>
+<link rel="stylesheet" href="static/settings.css">
+<style>
+  .phead h1 svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;color:var(--c-primary)}
+  .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
+</style>
+</head>
+<body data-panel="proxy">
+
+<div class="phead">
+  <div class="pt">
+    <h1>
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3.5 9h17"/><path d="M3.5 15h17"/><path d="M12 3c2.5 2.6 2.5 15 0 18"/><path d="M12 3c-2.5 2.6-2.5 15 0 18"/></svg>
+      代理设置
+    </h1>
+    <div class="psub" id="pSub">配置 HTTP / HTTPS / SOCKS 代理，可选择同步到 APT、Docker、pip、npm、git</div>
+  </div>
+  <div class="pacts" id="pActs"></div>
+</div>
+
+<div id="pBody"><div class="empty">正在加载…</div></div>
+<div class="toast" id="toast"></div>
+
+<script src="static/settings.js"></script>
+</body>
+</html>

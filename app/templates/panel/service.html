@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>服务管理 · NAS控制面板</title>
+<link rel="stylesheet" href="static/settings.css">
+<style>
+  .phead h1 svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;color:var(--c-primary)}
+  .toolbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
+  .toolbar input[type=search]{flex:1;min-width:200px;padding:7px 10px;border:1px solid var(--c-border);border-radius:8px;background:var(--c-bg);color:var(--c-text);font:inherit}
+  .mono{font-variant-numeric:tabular-nums}
+  td .btn-mini{padding:3px 8px;font-size:12px;margin-right:4px}
+  .desc{color:var(--c-text-3);max-width:360px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+</style>
+</head>
+<body data-panel="service">
+
+<div class="phead">
+  <div class="pt">
+    <h1>
+      <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+      服务管理
+    </h1>
+    <div class="psub" id="pSub">查看 systemd 服务状态，可启动 / 停止 / 重启 / 开机自启</div>
+  </div>
+  <div class="pacts" id="pActs"></div>
+</div>
+
+<div id="pBody"><div class="empty">正在加载…</div></div>
+<div class="toast" id="toast"></div>
+
+<script src="static/settings.js"></script>
+</body>
+</html>

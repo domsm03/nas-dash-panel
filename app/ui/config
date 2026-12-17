@@ -1,0 +1,15 @@
+{
+    ".url": {
+        "com.nasdash.panel.main": {
+            "title": "NAS控制面板",
+            "desc": "飞牛OS 硬件监控与系统设置面板",
+            "icon": "images/icon-{0}.png",
+            "type": "iframe",
+            "protocol": "",
+            "gatewayPrefix": "/app/com-nasdash-panel",
+            "gatewaySocket": "app.sock",
+            "url": "/app/com-nasdash-panel",
+            "allUsers": true
+        }
+    }
+}

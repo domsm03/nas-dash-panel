@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CPU 设置 · NAS控制面板</title>
+<link rel="stylesheet" href="static/settings.css">
+<style>
+  .phead h1 svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;color:var(--c-primary)}
+</style>
+</head>
+<body data-panel="cpu">
+
+<div class="phead">
+  <div class="pt">
+    <h1>
+      <svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v2"/><path d="M15 2v2"/><path d="M9 20v2"/><path d="M15 20v2"/><path d="M2 9h2"/><path d="M2 15h2"/><path d="M20 9h2"/><path d="M20 15h2"/></svg>
+      CPU 设置
+    </h1>
+    <div class="psub" id="pSub">正在读取 CPU 调频信息…</div>
+  </div>
+  <div class="pacts" id="pActs"></div>
+</div>
+
+<div id="pBody"><div class="empty">正在加载…</div></div>
+<div class="toast" id="toast"></div>
+
+<script src="static/settings.js"></script>
+</body>
+</html>
